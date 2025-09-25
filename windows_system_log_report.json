@@ -1,0 +1,50 @@
+{
+    "log_summary": {
+        "Information": 25696,
+        "Error": 1044,
+        "Warning": 17103,
+        "Critical": 27
+    },
+    "top_errors": [
+        [
+            "disk | 7",
+            486
+        ],
+        [
+            "Microsoft-Windows-DistributedCOM | 10010",
+            107
+        ],
+        [
+            "Microsoft-Windows-WindowsUpdateClient | 20",
+            93
+        ],
+        [
+            "Service Control Manager | 7000",
+            88
+        ],
+        [
+            "Service Control Manager | 7009",
+            57
+        ],
+        [
+            "Service Control Manager | 7031",
+            38
+        ],
+        [
+            "Service Control Manager | 7034",
+            30
+        ],
+        [
+            "EventLog | 6008",
+            28
+        ],
+        [
+            "Netwtw06 | 5007",
+            20
+        ],
+        [
+            "Service Control Manager | 7022",
+            17
+        ]
+    ]
+}
